@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="DIAMOND SYSTEMS icon">
+  <defs>
+    <radialGradient id="ds-bg" cx="50%" cy="50%" r="56%">
+      <stop offset="0%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#090a0c" />
+    </radialGradient>
+    <radialGradient id="ds-glow" cx="50%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#76b900" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#76b900" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="ds-core-glow" cx="50%" cy="50%" r="12%">
+      <stop offset="0%" stop-color="#76b900" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#76b900" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#ds-bg)" />
+  <circle cx="256" cy="256" r="190" fill="url(#ds-glow)" />
+
+  <!-- Subtle outer precision reticle frame -->
+  <polygon points="256,70.9 441.1,256 256,441.1 70.9,256" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2.2" />
+  <g stroke="#76b900" stroke-opacity="0.7" stroke-width="2.8" stroke-linecap="round">
+    <line x1="256" y1="69" x2="256" y2="80" />
+    <line x1="256" y1="443" x2="256" y2="432" />
+    <line x1="69" y1="256" x2="80" y2="256" />
+    <line x1="443" y1="256" x2="432" y2="256" />
+  </g>
+
+  <!-- Top-Left facet (machined silver/white) -->
+  <polygon points="250.6,250.6 250.6,92.2 171.4,171.4" fill="#f3f4f6" />
+  <polygon points="250.6,250.6 171.4,171.4 92.2,250.6" fill="#cbd2dc" />
+
+  <!-- Top-Right facet (signature green) -->
+  <polygon points="261.4,250.6 261.4,92.2 340.6,171.4" fill="#92db0c" />
+  <polygon points="261.4,250.6 340.6,171.4 419.8,250.6" fill="#76b900" />
+
+  <!-- Bottom-Right facet (slate titanium) -->
+  <polygon points="261.4,261.4 419.8,261.4 340.6,340.6" fill="#8a94a3" />
+  <polygon points="261.4,261.4 340.6,340.6 261.4,419.8" fill="#5c6573" />
+
+  <!-- Bottom-Left facet (deep emerald green) -->
+  <polygon points="250.6,261.4 250.6,419.8 171.4,340.6" fill="#568a00" />
+  <polygon points="250.6,261.4 171.4,340.6 92.2,261.4" fill="#345600" />
+
+  <!-- Central GPU die bezel & glowing core -->
+  <polygon points="256,195.4 316.6,256 256,316.6 195.4,256" fill="#090a0c" />
+  <circle cx="256" cy="256" r="56" fill="url(#ds-core-glow)" />
+  <polygon points="256,222.4 289.6,256 256,289.6 222.4,256" fill="#76b900" />
+  <polygon points="256,222.4 289.6,256 256,256 222.4,256" fill="#92db0c" />
+</svg>

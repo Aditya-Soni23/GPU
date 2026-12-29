@@ -1,0 +1,6 @@
+{
+  "name": "DIAMOND SYSTEMS",
+  "description": "Precision GPU monitoring dashboard featuring an interactive 3D NVIDIA GeForce GTX 1650 visualizer, live telemetry graphs, and nvidia-smi/Tauri hardware abstraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+{
+  "rules": {
+    "diamond_systems": {
+      "devices": {
+        "$deviceId": {
+          ".read": "auth != null",
+          ".write": "auth != null && (auth.token.diamond_device == $deviceId || auth.token.email == 'collector@yourdomain.com')"
+        }
+      }
+    }
+  }
+}
